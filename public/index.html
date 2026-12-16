@@ -1,30 +1,293 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Enar Digital | Coming Soon</title>
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      background: #0f172a;
-      color: #f8fafc;
-      text-align: center;
-    }
-    main { padding: 24px; }
-    h1 { font-size: clamp(2rem, 6vw, 3.5rem); margin: 0 0 12px; }
-    p { font-size: 1.1rem; color: #94a3b8; margin: 0; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enar Digital | Meta &amp; Google Ads and Ad Creative</title>
+<meta name="description" content="Enar Digital plans, makes and runs Meta and Google ads for businesses in the US, UK and Canada, and reports every dollar.">
+<meta property="og:title" content="Enar Digital | Creative strategy that drives growth">
+<meta property="og:description" content="Meta Ads, Google Ads and ad creative for businesses in the US, UK and Canada.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://enardigital.com/">
+<meta name="theme-color" content="#050A1E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F5BFF'/%3E%3Cpath d='M20 16h24v7H28v6h14v7H28v5h16v7H20z' fill='white'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050A1E;--navy:#0B1A4A;--card:#0B1433;--card2:#111D47;--line:#1E2B5C;--blue:#1F5BFF;--sky:#6E9BFF;--muted:#A7B2D1;--green:#3DDC97}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{margin:0;position:relative;background:var(--bg);color:#fff;font-family:'Plus Jakarta Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--sky)}
+img,video{max-width:100%}
+.wrap{position:relative;max-width:1200px;margin:0 auto;padding:0 32px}
+.bgfx{position:absolute;left:0;top:0;width:100%;height:1500px;overflow:hidden;pointer-events:none}
+.glow{position:absolute;pointer-events:none;border-radius:50%}
+.g1{left:-320px;top:-360px;width:900px;height:900px;background:radial-gradient(closest-side,rgba(31,91,255,.55),rgba(31,91,255,0))}
+.g2{right:-200px;top:380px;width:900px;height:700px;background:radial-gradient(closest-side,rgba(31,91,255,.35),rgba(31,91,255,0))}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:28px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.brand-mark{width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,#6E9BFF,#1F5BFF 55%,#0B2C8C);display:grid;place-items:center;font-weight:800;font-size:22px;box-shadow:0 6px 20px rgba(31,91,255,.45)}
+.brand-name{font-weight:800;font-size:20px;letter-spacing:.06em}
+.brand-name span{font-weight:500;color:var(--muted);letter-spacing:.14em;font-size:13px;margin-left:6px}
+nav{display:flex;gap:36px;font-size:16px;font-weight:500}
+nav a{color:#fff;text-decoration:none}nav a:hover{color:var(--sky)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--bg);text-decoration:none;font-weight:700;border-radius:12px;transition:background .15s,transform .15s}
+.btn:hover{background:#E6ECFF;transform:translateY(-1px)}
+.btn-sm{font-size:15px;padding:12px 22px;border-radius:10px;font-weight:600}
+.btn-lg{font-size:18px;padding:20px 36px}
+.btn-ghost{display:inline-flex;align-items:center;color:#fff;text-decoration:none;font-weight:600;font-size:18px;padding:20px 28px;border-radius:12px;border:1px solid var(--line)}
+.btn-ghost:hover{border-color:#2C3F80}
+.eyebrow{margin:0 0 16px;font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--sky)}
+h1{margin:0;font-size:clamp(44px,7vw,76px);line-height:1.04;font-weight:800;letter-spacing:-.02em}
+h2{margin:0;font-size:clamp(34px,4.6vw,48px);line-height:1.12;font-weight:800;letter-spacing:-.02em}
+.lead{font-size:19px;line-height:30px;color:var(--muted)}
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:56px;padding:80px 0 72px}
+.hero-copy{flex:1 1 520px;min-width:0}
+.hero-copy .lead{margin:28px 0 0;max-width:560px}
+.ctas{display:flex;flex-wrap:wrap;gap:16px;margin-top:40px}
+.hero-art{flex:1 1 400px;position:relative;height:520px;min-width:0}
+.hero-art .halo{position:absolute;inset:12% 8%;border-radius:50%;box-shadow:0 0 160px 50px rgba(31,91,255,.45)}
+.ad{position:absolute;width:56%;aspect-ratio:4/5;border-radius:18px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08)}
+.ad img{width:100%;height:100%;object-fit:cover;display:block}
+.ad.a1{left:2%;top:12%;transform:rotate(-8deg)}
+.ad.a2{right:2%;top:14%;transform:rotate(7deg)}
+.ad.a3{left:22%;top:0;transform:rotate(-1deg);z-index:2;width:58%}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats>div{padding:36px 24px;text-align:center}
+.stats>div+div{border-left:1px solid var(--line)}
+.stat-n{font-size:44px;line-height:48px;font-weight:800}
+.stat-l{margin-top:8px;font-size:16px;color:var(--muted)}
+section.block{padding:120px 0 0}
+.head-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px}
+.head-row p.note{margin:0;max-width:420px;font-size:16px;line-height:26px;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;transition:border-color .15s}
+.card:hover{border-color:#2C3F80}
+.results{display:flex;flex-direction:column;gap:24px;margin-top:56px}
+.result{padding:32px;display:flex;flex-direction:column;gap:28px}
+.r-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:32px}
+.r-main{flex:1 1 360px;min-width:0}
+.tags{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.pill{font-size:13px;font-weight:600;color:var(--sky);background:var(--card2);border-radius:999px;padding:6px 12px}
+.date{font-size:13px;color:var(--muted)}
+.big{display:flex;flex-wrap:wrap;align-items:baseline;gap:16px;margin-top:20px}
+.big b{font-size:64px;line-height:64px;font-weight:800;letter-spacing:-.02em}
+.big span{font-size:18px;color:var(--muted)}
+.r-main p{margin:16px 0 0;font-size:16px;line-height:26px}
+.kpis{flex:1 1 420px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.kpis div div:first-child{font-size:13px;color:var(--muted)}
+.kpis div div:last-child{margin-top:4px;font-size:26px;line-height:32px;font-weight:800}
+.shot{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:0 12px 32px rgba(0,0,0,.35)}
+.shot-bar{display:flex;align-items:center;gap:8px;padding:10px 14px;background:#EEF2FB;border-bottom:1px solid #D6DDEE}
+.shot-bar i{width:10px;height:10px;border-radius:50%;background:#C9D1E6}
+.shot-bar span{margin-left:8px;font-size:12px;font-weight:600;color:#4A5578}
+.shot-scroll{overflow-x:auto}
+.shot-scroll a{display:block;min-width:900px}
+.shot-scroll img{display:block;width:100%;height:auto}
+figcaption{margin-top:12px;font-size:13px;color:var(--muted)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-top:56px}
+.svc{padding:32px}
+.svc h3{margin:24px 0 12px;font-size:22px;line-height:28px;font-weight:700}
+.svc p,.step p,.price p{margin:0;font-size:16px;line-height:26px;color:var(--muted)}
+.work{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:56px}
+.work figure{margin:0}
+.work .tile{aspect-ratio:4/5;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--card2)}
+.work .tile img,.work .tile video{width:100%;height:100%;object-fit:cover;display:block}
+.work figcaption{font-size:14px}
+.work figcaption b{color:#fff;font-weight:600}
+.steps{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.step{border-top:2px solid var(--blue);padding-top:24px}
+.step .when{font-size:14px;font-weight:700;color:var(--sky)}
+.step h3{margin:8px 0;font-size:20px;line-height:28px;font-weight:700}
+.price{padding:36px;display:flex;flex-direction:column;gap:16px}
+.price h3{margin:0;font-size:20px;font-weight:700}
+.price .amt b{font-size:44px;font-weight:800}
+.price .amt span{color:var(--muted)}
+.price.hot{background:var(--blue);border-color:var(--blue)}
+.price.hot p,.price.hot .amt span{color:#fff}
+.about{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.about>div{flex:1 1 480px;min-width:0}
+.about .lead{margin:24px 0 0}
+.duo{flex:1 1 380px!important;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.duo .card{padding:28px}
+.duo .card b{display:block;font-size:18px;margin-top:16px}
+.duo .card span{display:block;margin-top:6px;font-size:15px;line-height:24px;color:var(--muted)}
+.book{position:relative;margin:120px 0 0;border-radius:28px;overflow:hidden;background:var(--navy);padding:80px 48px;text-align:center}
+.book .g3{left:50%;top:-300px;width:900px;height:600px;margin-left:-450px;background:radial-gradient(closest-side,rgba(31,91,255,.55),rgba(31,91,255,0))}
+.book h2{max-width:760px;margin:0 auto}
+.book .lead{margin:20px auto 0;max-width:560px;color:#C9D3EE}
+.book .btn{margin-top:40px}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;padding:56px 0 48px;margin-top:80px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer a{color:var(--muted)}
+@media (max-width:860px){nav{display:none}.hero{padding-top:40px}.hero-art{height:420px}.stats>div+div{border-left:0;border-top:1px solid var(--line)}section.block{padding-top:88px}}
+@media (max-width:520px){.wrap{padding:0 20px}.btn-sm{display:none}.hero-art{height:340px}.big b{font-size:52px;line-height:52px}.kpis div div:last-child{font-size:20px}.book{padding:56px 24px}.result{padding:22px}.duo{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
 </head>
 <body>
-  <main>
-    <h1>Enar Digital</h1>
-    <p>Our website is under construction. Check back soon.</p>
-  </main>
+<div class="bgfx" aria-hidden="true"><div class="glow g1"></div><div class="glow g2"></div></div>
+<div class="wrap">
+
+<header>
+<a class="brand" href="#top" aria-label="Enar Digital home"><span class="brand-mark" aria-hidden="true">E</span><span class="brand-name">ENAR<span>DIGITAL</span></span></a>
+<nav aria-label="Main"><a href="#results">Results</a><a href="#services">Services</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#about">About</a></nav>
+<a class="btn btn-sm" href="#book">Book a free 30-min call <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</header>
+
+<main>
+<section id="top" class="hero">
+<div class="hero-copy">
+<p class="eyebrow" style="color:var(--muted)">Performance marketing &amp; creative</p>
+<h1>Creative Strategy That Drives Growth</h1>
+<p class="lead">We plan, make and run Meta and Google ads for businesses in the US, UK and Canada, and report every dollar.</p>
+<div class="ctas">
+<a class="btn btn-lg" href="#book">Book a free 30-min call <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="btn-ghost" href="#work">See sample ads</a>
+</div>
+</div>
+<div class="hero-art" aria-hidden="true">
+<div class="halo"></div>
+<div class="ad a1"><img src="assets/work-toyotomi-winterstaysoutside.jpg" alt=""></div>
+<div class="ad a2"><img src="assets/work-toyotomi-setitonce.jpg" alt=""></div>
+<div class="ad a3"><img src="assets/work-toyotomi-notwhite.jpg" alt=""></div>
+</div>
+</section>
+
+<section class="stats" aria-label="At a glance">
+<div><div class="stat-n">6+ yrs</div><div class="stat-l">Running paid media</div></div>
+<div><div class="stat-n">10 days</div><div class="stat-l">From brief to ads live</div></div>
+<div><div class="stat-n">2 people</div><div class="stat-l">Senior, hands-on, no juniors</div></div>
+</section>
+
+<section id="results" class="block">
+<div class="head-row">
+<div><p class="eyebrow">Results</p><h2 style="max-width:680px">Numbers from real ad accounts</h2></div>
+<p class="note">Three recent Meta campaigns we ran. The screenshots are straight from Ads Manager, not redrawn.</p>
+</div>
+<div class="results">
+<article class="card result">
+<div class="r-top">
+<div class="r-main">
+<div class="tags"><span class="pill">Ecommerce · Sales</span><span class="date">1 Oct – 10 Nov 2026</span></div>
+<div class="big"><b style="color:var(--green)">34.79</b><span>ROAS</span></div>
+<p>$785.84 in ads brought back $27,340.30 in tracked sales, on a $20-a-day budget.</p>
+</div>
+<div class="kpis"><div><div>Purchases</div><div>71</div></div><div><div>Cost per purchase</div><div>$11.07</div></div><div><div>Amount spent</div><div>$785.84</div></div></div>
+</div>
+<figure style="margin:0">
+<div class="shot"><div class="shot-bar"><i></i><i></i><i></i><span>Meta Ads Manager</span></div>
+<div class="shot-scroll"><a href="assets/result-sales-34x.jpg" target="_blank" rel="noopener" aria-label="Open the full-size screenshot"><img src="assets/result-sales-34x.jpg" loading="lazy" width="1600" height="178" alt="Meta Ads Manager: sales campaign, $785.84 spent, 71 website purchases at $11.07, ROAS 34.79, $27,340.30 purchase value"></a></div></div>
+<figcaption>Screenshot from the client's Ads Manager. Client name hidden. Click to see it full size.</figcaption>
+</figure>
+</article>
+
+<article class="card result">
+<div class="r-top">
+<div class="r-main">
+<div class="tags"><span class="pill">Lead generation · Instant form</span><span class="date">1 – 31 Oct 2026</span></div>
+<div class="big"><b>588</b><span>leads in a month</span></div>
+<p>€1,562.36 in ads reached 71,409 people and brought in 588 form leads.</p>
+</div>
+<div class="kpis"><div><div>Cost per lead</div><div>€2.66</div></div><div><div>Reach</div><div>71,409</div></div><div><div>CPM</div><div>€8.59</div></div></div>
+</div>
+<figure style="margin:0">
+<div class="shot"><div class="shot-bar"><i></i><i></i><i></i><span>Meta Ads Manager</span></div>
+<div class="shot-scroll"><a href="assets/result-leads-588.jpg" target="_blank" rel="noopener" aria-label="Open the full-size screenshot"><img src="assets/result-leads-588.jpg" loading="lazy" width="1600" height="181" alt="Meta Ads Manager: lead campaign, 588 form leads at €2.66, reach 71,409, €1,562.36 spent, CPM €8.59"></a></div></div>
+<figcaption>Screenshot from the client's Ads Manager. Client name hidden. Click to see it full size.</figcaption>
+</figure>
+</article>
+
+<article class="card result">
+<div class="r-top">
+<div class="r-main">
+<div class="tags"><span class="pill">Ecommerce · Sales</span><span class="date">9 – 31 Oct 2026</span></div>
+<div class="big"><b style="color:var(--green)">3.05</b><span>ROAS</span></div>
+<p>€2,142.76 in ads brought back €6,535.01 in website purchases in 23 days.</p>
+</div>
+<div class="kpis"><div><div>Purchases</div><div>63</div></div><div><div>Cost per purchase</div><div>€34.01</div></div><div><div>Purchase value</div><div>€6,535</div></div></div>
+</div>
+<figure style="margin:0">
+<div class="shot"><div class="shot-bar"><i></i><i></i><i></i><span>Meta Ads Manager</span></div>
+<div class="shot-scroll"><a href="assets/result-sales-3x.jpg" target="_blank" rel="noopener" aria-label="Open the full-size screenshot"><img src="assets/result-sales-3x.jpg" loading="lazy" width="1600" height="175" alt="Meta Ads Manager: sales campaign, 63 website purchases at €34.01, ROAS 3.05, €6,535.01 purchase value, €2,142.76 spent"></a></div></div>
+<figcaption>Screenshot from the client's Ads Manager. Client name hidden. Click to see it full size.</figcaption>
+</figure>
+</article>
+</div>
+</section>
+
+<section id="services" class="block">
+<p class="eyebrow">Services</p>
+<h2 style="max-width:720px">Ads and the creative that feeds them, under one roof</h2>
+<div class="grid3">
+<div class="card svc"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#6E9BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg><h3>Meta Ads</h3><p>Account audit, campaign structure, weekly creative tests and budget moves on Facebook and Instagram.</p></div>
+<div class="card svc"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#6E9BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><h3>Google Ads</h3><p>Search, Performance Max and Shopping campaigns set up around your goals, with clean conversion tracking.</p></div>
+<div class="card svc"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#6E9BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M10 9l5 3-5 3z"/></svg><h3>Ad creative</h3><p>Static ads, short videos and UGC-style edits made for the feed, built from what your data says is working.</p></div>
+</div>
+</section>
+
+<section id="work" class="block">
+<div class="head-row">
+<div><p class="eyebrow">Work</p><h2 style="max-width:640px">Ads we make</h2></div>
+<p class="note">Concept work for real brands, made unpaid to show our style. Client results appear here once clients allow it.</p>
+</div>
+<div class="work">
+<figure><div class="tile"><video src="assets/work-toyotomi-reel.mp4" poster="assets/work-toyotomi-winterstaysoutside.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Animated reel concept for an air-conditioner brand"></video></div><figcaption><b>Animated reel</b> · AC brand concept</figcaption></figure>
+<figure><div class="tile"><img src="assets/work-toyotomi-notwhite.jpg" loading="lazy" alt="Static ad concept: 'Who said an AC has to be white?' with a dark blue air conditioner"></div><figcaption><b>Static, product hero</b> · AC brand concept</figcaption></figure>
+<figure><div class="tile"><img src="assets/work-toyotomi-winterstaysoutside.jpg" loading="lazy" alt="Static ad concept: 'Winter stays outside.' with an air conditioner blowing warm air"></div><figcaption><b>Static, seasonal</b> · AC brand concept</figcaption></figure>
+<figure><div class="tile"><img src="assets/work-toyotomi-setitonce.jpg" loading="lazy" alt="Static ad concept: 'Set it once. Comfy all day.' with indoor and outdoor units"></div><figcaption><b>Static, feature</b> · AC brand concept</figcaption></figure>
+</div>
+</section>
+
+<section id="process" class="block">
+<p class="eyebrow">How we work</p>
+<h2 style="max-width:720px">Your first 30 days</h2>
+<ol class="steps">
+<li class="step"><div class="when">Day 1–5</div><h3>Audit</h3><p>We review your accounts, tracking, margins and best-selling offers.</p></li>
+<li class="step"><div class="when">Day 5–10</div><h3>Create</h3><p>New ads built around two or three clear ideas, approved by you.</p></li>
+<li class="step"><div class="when">Day 10–25</div><h3>Test</h3><p>Ads go live with a clear stop rule. Weak ads are cut fast.</p></li>
+<li class="step"><div class="when">Day 30</div><h3>Report</h3><p>Spend, fees and results on separate lines, and the plan for month two.</p></li>
+</ol>
+</section>
+
+<section id="pricing" class="block">
+<p class="eyebrow">Pricing</p>
+<h2 style="max-width:720px">Start small, then grow together</h2>
+<div class="grid3">
+<div class="card price"><h3>Creative Test Pack</h3><div class="amt"><b>$490</b><span> once</span></div><p>6 static ads and 2 short videos in 10 working days. A low-risk way to try us.</p></div>
+<div class="card price hot"><h3>One channel</h3><div class="amt"><b>$1,200</b><span> / month</span></div><p>Meta Ads or Google Ads, with 6 new ads a month. Three months first, then 30 days' notice.</p></div>
+<div class="card price"><h3>Both channels</h3><div class="amt"><b>$1,900</b><span> / month</span></div><p>Meta and Google together, 6 new ads a month, one report. For businesses spending $3,000+ a month on ads.</p></div>
+</div>
+</section>
+
+<section id="about" class="block about">
+<div>
+<p class="eyebrow">About</p>
+<h2>Two specialists. No account managers in between.</h2>
+<p class="lead">One of us runs ads and strategy, the other leads creative. You talk to the people doing the work, on your time zone's mornings.</p>
+</div>
+<div class="duo">
+<div class="card"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#6E9BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg><b>Ads &amp; strategy</b><span>Campaigns, tracking, budgets and reporting.</span></div>
+<div class="card"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#6E9BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18z"/><circle cx="11" cy="11" r="2"/></svg><b>Creative</b><span>Statics, video and UGC-style edits for the feed.</span></div>
+</div>
+</section>
+
+<section id="book" class="book">
+<div class="glow g3" aria-hidden="true"></div>
+<div style="position:relative">
+<h2>See what better creative could do for your business</h2>
+<p class="lead">In 30 minutes we look at your ads together and give you three things to test, whether you hire us or not.</p>
+<a class="btn btn-lg" href="mailto:hello@enardigital.com?subject=Free%2030-min%20call">Book a free 30-min call <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+</section>
+</main>
+
+<footer>
+<span class="brand"><span class="brand-mark" aria-hidden="true" style="width:30px;height:30px;font-size:16px;border-radius:8px">E</span><span class="brand-name" style="font-size:16px">ENAR<span>DIGITAL</span></span></span>
+<span>Meta Ads, Google Ads and ad creative for businesses. Based in Tirana, working with the US, UK and Canada.</span>
+<a href="mailto:hello@enardigital.com">hello@enardigital.com</a>
+</footer>
+</div>
 </body>
 </html>
