@@ -1,0 +1,25 @@
+.lf{width:100%;max-width:640px;margin:36px auto 0;text-align:left;background:var(--card,#0B0E1A);border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:28px;box-shadow:0 30px 80px rgba(0,0,0,.45);color:#fff}
+.lf-top{display:flex;justify-content:space-between;font-size:13px;color:#8A90A6}
+.lf-bar{height:4px;border-radius:4px;background:rgba(255,255,255,.08);margin:10px 0 24px;overflow:hidden}
+.lf-bar i{display:block;height:100%;background:#1F5BFF;transition:width .25s}
+.lf h2.lf-q{margin:0;font-size:24px;line-height:1.25;letter-spacing:-.02em;font-weight:600}
+.lf-hint{margin:10px 0 0;font-size:14px;line-height:1.5;color:#8A90A6}
+.lf label.lf-field{display:block;margin-top:18px;font-size:12px;color:#8A90A6}
+.lf input[type=text],.lf input[type=email],.lf input[type=tel],.lf select{font:inherit;font-size:17px;color:#fff;background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.18);border-radius:0;padding:10px 0;width:100%}
+.lf input:focus,.lf select:focus{outline:0;border-bottom-color:#6E9BFF}
+.lf select option{background:#0B0E1A}
+.lf-phone{display:grid;grid-template-columns:96px 1fr;gap:12px}
+.lf-opts{margin-top:18px;display:flex;flex-direction:column;gap:8px}
+.lf-opt{display:flex;align-items:center;gap:12px;padding:13px 14px;border:1px solid rgba(255,255,255,.1);border-radius:14px;cursor:pointer;font-size:16px}
+.lf-opt input{position:absolute;opacity:0}
+.lf-opt b{display:inline-grid;place-items:center;flex:none;width:24px;height:24px;border-radius:50%;border:1px solid rgba(255,255,255,.25);font-size:11px;font-weight:500}
+.lf-opt:has(input:checked){border-color:#6E9BFF;background:rgba(31,91,255,.18)}
+.lf-opt:has(input:focus-visible){outline:2px solid #6E9BFF}
+.lf-nav{display:flex;gap:12px;align-items:center;margin-top:24px}
+.lf button{font:inherit;font-weight:500;cursor:pointer;border-radius:14px;padding:12px 26px;border:0;background:#1F5BFF;color:#fff}
+.lf button.lf-back{background:transparent;color:#8A90A6;padding:12px 8px}
+.lf button:disabled{opacity:.6}
+.lf-err{margin:14px 0 0;color:#ff8f8f;font-size:14px}
+.lf-cal{margin-top:20px;border:1px dashed rgba(255,255,255,.25);border-radius:16px;padding:32px 20px;text-align:center;color:#C4C9DA}
+.lf iframe{width:100%;height:660px;border:0;border-radius:16px;margin-top:20px;background:#fff}
+.lf a{color:#6E9BFF}
